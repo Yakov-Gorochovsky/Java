@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.udp.UdpServerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-09T21:15:36" hostname="LAPTOP-A9SQHSHU" time="0.59">
+  <properties/>
+  <testcase name="testPacketProcessing()" classname="com.example.udp.UdpServerTest" time="0.59"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[[Thread-4] INFO com.example.udp.UdpServer - UDP Server started on port 9999
+[pool-1-thread-1] INFO com.example.udp.WorkerExecutor - Processed packet: id=TEST_ID_1, ts=123456789
+]]></system-err>
+</testsuite>

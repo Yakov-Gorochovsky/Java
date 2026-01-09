@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.udp.EncryptionServiceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-09T21:15:35" hostname="LAPTOP-A9SQHSHU" time="0.584">
+  <properties/>
+  <testcase name="testEncryptionDecryption()" classname="com.example.udp.EncryptionServiceTest" time="0.584"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
